@@ -14,7 +14,7 @@ This is how to create `ME Infinity Dirt Cell`
 StartupEvents.registry('item', event => {
     event.create('dirt_cell', 'custom_infinity_cell')
          .texture('kubejs:item/dirt_cell')
-	 .fluidType('minecraft:dirt')
+	 .itemType('minecraft:dirt')
 	 .cellModel('kubejs:block/drive/dirt_cell');
 })
 ```
